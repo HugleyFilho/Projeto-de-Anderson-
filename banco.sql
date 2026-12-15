@@ -5,7 +5,7 @@ CREATE DATABASE IF NOT EXISTS cadastro_db
 
 -- TROQUE a senha abaixo (e use a mesma no index.php)
 CREATE USER IF NOT EXISTS 'cadastro_user'@'localhost' IDENTIFIED BY 'SenhaForte@123';
-GRANT SELECT, INSERT, DELETE ON cadastro_db.* TO 'cadastro_user'@'localhost';
+GRANT SELECT, INSERT, UPDATE, DELETE ON cadastro_db.* TO 'cadastro_user'@'localhost';
 FLUSH PRIVILEGES;
 
 USE cadastro_db;
